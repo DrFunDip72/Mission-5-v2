@@ -1,0 +1,27 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="row">
+    <div class="col-12">
+        <h2>Welcome to Photography Tutoring</h2>
+        <p>
+            Photography is a creative and technical hobby that lets you capture moments and tell stories through images.
+            This site shares my hobby of photography and provides a simple calculator so you can estimate tutoring costs.
+        </p>
+        <p>
+            I focus on camera technique, composition, lighting, and post-processing workflows. Lessons are tailored to your goals —
+            whether you're learning basic exposure or advanced studio lighting.
+        </p>
+
+        <p>
+            Navigate to the Tutor Calculator to tell me how many hours you'd like and get a quote.
+        </p>
+        <a class="btn btn-primary" asp-controller="Home" asp-action="Tutor">Go to Tutor Calculator</a>
+
+        <figure class="mt-4">
+            <img src="~/images/profile.jpg" alt="Profile photo for Justin Maxwell" class="img-fluid rounded mb-2" />
+            <figcaption class="text-muted">Profile photo for Justin Maxwell</figcaption>
+        </figure>
+    </div>
+</div>
